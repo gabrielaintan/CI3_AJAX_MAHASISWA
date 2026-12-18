@@ -1,0 +1,257 @@
+
+/* =========================
+   TEMA BURGUNDY
+========================= */
+
+:root {
+    --burgundy: #4b1420;
+    --maroon: #722638;
+    --rose: #853044;
+    --cream: #f8f3f2;
+    --soft-pink: #f0dce0;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cream);
+    color: #382326;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--burgundy) !important;
+    box-shadow: 0 3px 12px rgba(75, 20, 32, 0.15);
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: white !important;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+    color: #f0dce0 !important;
+}
+
+/* CONTAINER */
+.container {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+/* CARD */
+.card {
+    background: var(--white);
+    border: 1px solid #ead9dc;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(75, 20, 32, 0.07);
+    overflow: hidden;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-header {
+    background: var(--burgundy);
+    color: white;
+    border-bottom: none;
+    font-weight: 600;
+    padding: 16px 22px;
+}
+
+.card-title,
+h1, h2, h3, h4, h5 {
+    color: var(--burgundy);
+    font-weight: 700;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* BUTTON */
+.btn-primary {
+    background-color: var(--maroon);
+    border-color: var(--maroon);
+    border-radius: 8px;
+    padding: 9px 20px;
+}
+
+.btn-primary:hover {
+    background-color: var(--burgundy);
+    border-color: var(--burgundy);
+}
+
+.btn-success {
+    background-color: #55765b;
+    border-color: #55765b;
+}
+
+.btn-danger {
+    background-color: var(--rose);
+    border-color: var(--rose);
+    border-radius: 8px;
+}
+
+.btn-danger:hover {
+    background-color: var(--burgundy);
+    border-color: var(--burgundy);
+}
+
+/* FORM */
+.form-control {
+    border: 1px solid #dfc5ca;
+    border-radius: 8px;
+    padding: 11px 13px;
+}
+
+.form-control:focus {
+    border-color: var(--maroon);
+    box-shadow: 0 0 0 0.2rem rgba(114, 38, 56, 0.15);
+}
+
+/* TABLE */
+.table thead th {
+    background-color: var(--burgundy);
+    color: white;
+    border: none;
+}
+
+.table tbody tr:hover {
+    background-color: #f8edef;
+}
+
+/* ALERT */
+.alert-success {
+    background-color: #edf5ed;
+    border-color: #c8dfca;
+    color: #315d37;
+}
+
+.alert-danger {
+    background-color: #f8e9ec;
+    border-color: #e8c4cb;
+    color: var(--burgundy);
+}
+
+/* LINKS */
+a {
+    color: var(--maroon);
+}
+
+a:hover {
+    color: var(--burgundy);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+}
+body {
+    background-color: #f8f3f2 !important;
+}
+
+.navbar {
+    background-color: #4b1420 !important;
+}
+
+.navbar-brand {
+    color: white !important;
+}
+
+.card {
+    border: 1px solid #ead9dc;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #4b1420;
+}
+
+/* =========================
+   AUTHENTICATION PAGES
+========================= */
+
+body {
+    background-color: #f8f3f2 !important;
+    color: #382326;
+}
+
+/* Navbar */
+.navbar,
+.navbar.bg-primary {
+    background-color: #4b1420 !important;
+}
+
+/* Judul */
+h1, h2, h3, h4 {
+    color: #4b1420;
+}
+
+/* Card login, register, reset */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #ead9dc;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(75, 20, 32, 0.08);
+}
+
+/* Tombol */
+.btn-primary,
+button.btn-primary {
+    background-color: #722638 !important;
+    border-color: #722638 !important;
+    color: white !important;
+}
+
+.btn-primary:hover {
+    background-color: #4b1420 !important;
+    border-color: #4b1420 !important;
+}
+
+/* Tombol logout */
+.btn-light {
+    color: #4b1420 !important;
+}
+
+/* Input */
+.form-control {
+    border: 1px solid #dfc5ca;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #722638;
+    box-shadow: 0 0 0 0.2rem rgba(114, 38, 56, 0.15);
+}
+
+/* Link */
+a {
+    color: #722638;
+}
+
+a:hover {
+    color: #4b1420;
+}
+
+/* Alert */
+.alert-success {
+    background-color: #edf5ed;
+}
+
+.alert-danger {
+    background-color: #f8e9ec;
+    color: #4b1420;
+}
